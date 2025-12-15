@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    /* font-family: "Inter", sans-serif; */
+}
+#nav{
+    margin-bottom:88px;
+}
+#nav-container{
+    width:78%;
+    margin:0 auto;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  padding-top:30px;
+}
+/* common */
+.container{
+    width:78%;
+    margin:0 auto; 
+}
+#hero{
+    margin-bottom:60px;
+}
+
+
+
+/* hero section */
+
+#hero-container{
+    background-color:rgba(254, 234, 233, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:48px;
+    border:none;
+    border-radius: 16px;
+
+}
+#hero-content h1{
+   font-size:43px;
+   font-weight: 700px; 
+   margin-bottom:10px;
+   color: rgba(31, 31, 31, 1);
+}
+#hero-content p{
+    font-weight:400px;
+    line-height: 26px;
+    font-family: "Inter", sans-serif;
+    margin-bottom:10px;
+    color: rgba(78, 78, 78, 1);
+    font-size:16px;
+    
+}
+#hero-content h2{
+color: rgba(255, 19, 111, 1);
+font-size:35px;
+font-weight:500px;
+ margin-bottom:10px;
+}
+#hero-content button{
+    width:168px;
+   padding: 14px 20px 14px 20px;
+   border:none;
+   border-radius: 6px;
+   background-image: linear-gradient(180.00deg, rgba(255, 88, 155, 1),rgba(255, 19, 111, 1) 100%);
+   color: rgba(255, 255, 255, 1);
+   font-weight:500px;
+   font-family: "Inter", sans-serif;
+
+}
+#hero-img{
+    width:100%;
+    max-width:400px;
+}
+#category{
+    margin-bottom:100px;
+}
+ .heading{
+    font-size:36px;
+    font-weight: 600px;
+    color: rgba(31, 31, 31, 1);
+    margin-bottom:24px;
+ }
+ #category-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    gap:26px;
+ }
+ .category-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:360px;
+    flex:1;
+    padding:25px;
+    border:none;
+    border-radius:16px;
+ }
+ .category-card p{
+    font-size: 36px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 1);
+ }
+ category-card img{
+    max-width: 68px;
+ }
+
+ /* product-card */
+ #product{
+    margin-bottom:100px;
+ }
+ .product-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:24px;
+    
+    
+ }
+ .product-card{
+    width:360px;
+    flex:1;
+    
+justify-content: space-between;
+align-items: center;
+
+padding: 24px;
+text-align:center;
+border: 2px solid rgba(146, 146, 146, 1);
+border-radius: 20px;
+background: rgba(255, 255, 255, 1);
+box-shadow: 0px 6px 20px var;
+}
+.product-card img{
+    margin-bottom:22px;
+}
+.product-card h3{
+    color: rgba(31, 31, 31, 1);
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom:16px;
+
+
+}
+.product-card p{
+    color: rgba(78, 78, 78, 1);
+font-family: Inter;
+font-weight: 400;
+line-height: 26px;
+text-align: center;
+ margin-bottom:16px;
+}
+.product-card button{
+    width:168px;
+    padding: 14px 20px;
+    background: rgba(0, 0, 0, 1);
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 1);
+font-family: Inter;
+font-size: 16px;
+font-weight: 500;
+
+   
+}
+.product-box{
+    margin-bottom:100px;
+}
+
+/* newsletter */
+#newsletter{
+    margin-bottom:100px;
+
+}
+#newsletter-container{
+    align-items: center;
+    text-align: center;
+    padding:146px 246px;
+    background: rgba(255, 242, 241, 1);
+    border:none;
+    border-radius:16px;
+}
+#newsletter-container h2{
+    color: rgba(31, 31, 31, 1);
+    font-size: 30px;
+font-weight: 600;
+margin-bottom:6px;
+}
+#newsletter-container p{
+    color: rgba(112, 112, 112, 1);
+    font-size: 16px;
+font-weight: 500;
+}
+#newsletter-container form {
+    margin-top:20px;
+    display: flex;
+}
+
+#newsletter-container form input[type=text]{
+    width:100%;
+    padding:10px;
+    border:none;
+
+
+}
+#newsletter-container form button{
+    width:160px;
+    background-image: linear-gradient(to bottom, rgba(255, 88, 155, 1),rgba(255, 19, 111, 1));
+    border:none;
+    border-radius:6px;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    color:rgba(255, 255, 255, 1);
+}
